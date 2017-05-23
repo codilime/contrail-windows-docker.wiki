@@ -17,7 +17,10 @@ For issues not discussed here, look at Official Code Review Comments.
 
 * Handle errors as soon as possible
 * Functions that are not sure to be successful should return error as one of returned values
-```func SomeFunc(param string) (string, error) {```
+
+```
+func SomeFunc(param string) (string, error) {
+```
 
 ## Other guidelines
 
@@ -25,7 +28,10 @@ For issues not discussed here, look at Official Code Review Comments.
 * Often it's not possible
 * Use log module to provide logging capability
 * Remember to use different message levels correctly, ie. error for errors, info for regular info, debug for info which should usually be hidden, etc.
-```log.Infoln("Deleting HNS network", hnsID)```
+
+```
+log.Infoln("Deleting HNS network", hnsID)
+```
 
 ## Design
 
@@ -44,7 +50,10 @@ For issues not discussed here, look at Official Code Review Comments.
 * Use chans to communicate with goroutines
 * Unexported functions should be named in camel case with first letter lowercase
 * Functions should be named in camel case with first letter capital for exported functions
-```func CreateHNSNetwork(configuration *hcsshim.HNSNetwork) (string, error) {```
+
+```
+func CreateHNSNetwork(configuration *hcsshim.HNSNetwork) (string, error) {
+```
 
 ## Testing
 
